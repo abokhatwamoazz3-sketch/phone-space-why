@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "Phone Space Why",
+    "slug": "phone-space-why",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "io.github.abokhatwamoazz3sketch.phonespacewhy",
+      "config": {
+        "usesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0A0A0B",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "io.github.abokhatwamoazz3sketch.phonespacewhy"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "backgroundColor": "#0A0A0B",
+    "plugins": [
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Phone Space Why reads the size and date of your photos and videos, on your phone, to show what takes the most space.",
+          "savePhotosPermission": false,
+          "isAccessMediaLocationEnabled": false,
+          "granularPermissions": [
+            "photo",
+            "video"
+          ]
+        }
+      ]
+    ]
+  }
+}
